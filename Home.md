@@ -83,6 +83,7 @@ class NotificacionService:
 
     def enviar(self, mensaje, usuario):
         print(f"Notificación para {usuario}: {mensaje}")
+```
 
 #### 📌 Uso en vistas
 
@@ -94,3 +95,4 @@ def confirmar_compra(request):
     servicio = NotificacionService()
     servicio.enviar("Tu compra fue confirmada", request.user.username)
     return render(request, "confirmacion.html")
+```
