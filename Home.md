@@ -40,13 +40,12 @@ Se incluye un archivo [`setup.txt`](./setup.txt) con instrucciones de instalaci�
 ###  Actividad 3 – Inversión de Dependencias
 
 Antes, las vistas accedían directamente a los modelos:  
-```python
+
 # views.py (antes)
 productos = Producto.objects.all()
 
 Ahora, se aplica **Repository Pattern** para desacoplar la vista del modelo:  
 
-```python
 # repositories/producto_repository.py
 from ..models import Producto
 
@@ -60,7 +59,7 @@ def lista_productos(request):
     repo = ProductoRepository()
     productos = repo.get_all()
     return render(request, "productos.html", {"productos": productos})
-```python
+
 
 
 ---
