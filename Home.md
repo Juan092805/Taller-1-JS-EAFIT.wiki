@@ -61,7 +61,7 @@ def lista_productos(request):
     productos = repo.get_all()
     return render(request, "productos.html", {"productos": productos})
 
-
+```
 
 ---
 
