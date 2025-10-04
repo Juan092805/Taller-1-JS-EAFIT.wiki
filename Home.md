@@ -71,7 +71,7 @@ def lista_productos(request):
 Se aplicó el **Patrón Singleton** en un servicio de notificaciones centralizado.  
 Este patrón asegura que solo exista **una instancia** de la clase en toda la aplicación, lo cual es útil para servicios globales como notificaciones, logs o conexiones a APIs externas.
 
-#### 📌 Implementación
+####  Implementación
 
 ```python
 # services/notificacion_service.py
@@ -87,7 +87,7 @@ class NotificacionService:
         print(f"Notificación para {usuario}: {mensaje}")
 ```
 
-#### 📌 Uso en vistas
+####  Uso en vistas
 
 ```python
 from .services.notificacion_service import NotificacionService
