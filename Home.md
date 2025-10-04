@@ -40,6 +40,7 @@ Se incluye un archivo [`setup.txt`](./setup.txt) con instrucciones de instalaci�
 ###  Actividad 3 – Inversión de Dependencias
 
 Antes, las vistas accedían directamente a los modelos:  
+
 ```python
 # views.py (antes)
 productos = Producto.objects.all()
