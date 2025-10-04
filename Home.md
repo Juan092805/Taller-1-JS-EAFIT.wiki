@@ -1,5 +1,7 @@
 #  Taller 01 – JS-EAFIT
 
+Juan Manuel Castellanos
+Juan Pablo Betancourt
 Proyecto base desarrollado en **Django** para el curso de Ingeniería de Software.  
 Este repositorio contiene las soluciones de las **Actividades 1 a 4** del Taller 01.
 
