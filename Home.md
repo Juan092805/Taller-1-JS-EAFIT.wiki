@@ -61,6 +61,8 @@ def lista_productos(request):
     productos = repo.get_all()
     return render(request, "productos.html", {"productos": productos})
 
+---
+
 ###  Actividad 4 – Patrón de Diseño en Python
 
 Se aplicó el **Patrón Singleton** en un servicio de notificaciones centralizado.  
